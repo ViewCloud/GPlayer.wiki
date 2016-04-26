@@ -14,6 +14,7 @@ notify user's uuid to GuanCloud platform before getting offline, where uuid is [
 
 ```
 createLiveChannel(channelName, outputSourceType, sourceList)
+return channelId
 ```
 parameter|type|describe
 ---------|----|--------
@@ -21,7 +22,10 @@ channelName|String|channel name
 outputSourceType|String| Hls or Mpeg-dash
 
 
+###5. `startLiveChannel(channelId)`
 ###5. `deleteLiveChannel()`
 
 ###6. `modifyLiveChannel(channelId, channelName)`
+
+###7. `streamRecovery`
 
