@@ -10,7 +10,17 @@ register user's uuid to GuanCloud platform when getting online, where uuid is [u
 
 notify user's uuid to GuanCloud platform before getting offline, where uuid is [user_ip]_[random()]. 
 
-### `createLiveChannel(channelName, outputSourceType, sourceList)`
+### `createLiveChannel`
+
+```
+createLiveChannel(channelName, outputSourceType, sourceList)
+
+```
+parameter|type|describe
+---------|----|--------
+channelName|String|channel name
+outputSourceType|String| Hls or Mpeg-dash
+
 
 ### `deleteLiveChannel()`
 
