@@ -29,6 +29,7 @@ outputSourceType|String| Hls or Mpeg-dash
 parameter|type|describe
 ---------|----|--------
 channelIds|Array|channel Ids
+
 return|type|describe
 -----|------|-------
 code| Number | 200 or other values
