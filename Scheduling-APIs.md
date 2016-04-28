@@ -25,9 +25,11 @@ outputSourceType|String| Hls or Mpeg-dash
 
 ### `deleteLiveChannel`
 删除直播频道
+
 parameter|type|describe
 ---------|----|--------
 channelIds|Array|channel Ids
+return|type|describe
 code| Number | 200 or other values
 
 ### `startLiveChannel`
@@ -53,13 +55,14 @@ channelId|String|channel Id
 
 ### `modifyLiveChannel`
 修改直播频道
+
 parameter|type|describe
 ---------|----|--------
-
 channelName|String| channel name
 
 ### `describeLiveChannelList`
 查询直播频道列表
+
 parameter|type|describe
 ---------|----|--------
 channelStatus|Number|channel status(e.g.,0, 1, 2)
