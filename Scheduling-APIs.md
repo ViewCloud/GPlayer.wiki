@@ -25,9 +25,16 @@ outputSourceType|String| Hls or Mpeg-dash
 
 ### `deleteLiveChannel`
 删除直播频道
-
+parameter|type|describe
+---------|----|--------
+channelIds|Array|channel Ids
+---------|----|--------
+code| Number | 200 or other values
 ### `startLiveChannel`
 批量启用直播频道
+parameter|type|describe
+---------|----|--------
+channelIds|Array|channel Ids
 
 ### `stopLiveChannel`
 批量停止直播频道
