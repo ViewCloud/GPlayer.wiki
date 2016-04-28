@@ -64,38 +64,72 @@ message|String| success or fail message
 ### `stopLiveChannel`
 批量停止直播频道
 
+#### Input params
 parameter|type|describe
 ---------|----|--------
 channelIds|Array|channel Ids
 
+#### Output params
+parameter|type|describe
+-----|------|-------
+code|Number|e.g. success: 200, fail: 401 501
+message|String| success or fail message
+
 ### `describelLiveChannel`
 查询直播频道详情
 
+#### Input params
 parameter|type|describe
 ---------|----|--------
 channelId|String|channel Id
 
+#### Output params
+parameter|type|describe
+-----|------|-------
+code|Number|e.g. success: 200, fail: 401 501
+message|String| success or fail message
+
 ### `modifyLiveChannel`
 修改直播频道
 
+#### Input params
 parameter|type|describe
 ---------|----|--------
 channelName|String| channel name
 
+#### Output params
+parameter|type|describe
+-----|------|-------
+code|Number|e.g. success: 200, fail: 401 501
+message|String| success or fail message
+
 ### `describeLiveChannelList`
 查询直播频道列表
 
+#### Input params
 parameter|type|describe
 ---------|----|--------
 channelStatus|Number|channel status(e.g.,0, 1, 2)
+
+#### Output params
+parameter|type|describe
+-----|------|-------
+code|Number|e.g. success: 200, fail: 401 501
+message|String| success or fail message
 
 
 ### `describeLiveOnlineUsers`
 查询直播频道当前并发收看数
 
+#### Input params
 parameter|type|describe
 ---------|----|--------
 channelId|String|channel Id
 
+#### Output params
+parameter|type|describe
+-----|------|-------
+code|Number|e.g. success: 200, fail: 401 501
+message|String| success or fail message
 
 
