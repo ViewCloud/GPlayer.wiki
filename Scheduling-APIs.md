@@ -12,6 +12,7 @@ notify user's uuid to GuanCloud platform before getting offline, where uuid is [
 
 -------------------------------------------------
 ## Live BroadCast API
+[`describeLiveOnlineUsers`](#describeLiveOnlineUsers)
 ### `createLiveChannel`
 
 ```
