@@ -20,6 +20,7 @@ notify user's uuid to GuanCloud platform before getting offline, where uuid is [
 6. [`modifyLiveChannel `](#modifylivechannel)
 7. [`describeLiveChannelList `](#describelivechannellist)
 8. [`describeLiveOnlineUsers`](#describeliveonlineusers)
+
 ### `createLiveChannel`
 
 ```
