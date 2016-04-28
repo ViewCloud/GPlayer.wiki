@@ -11,35 +11,54 @@ register user's uuid to GuanCloud platform when getting online, where uuid is [u
 notify user's uuid to GuanCloud platform before getting offline, where uuid is [user_ip]_[random()]. 
 
 -------------------------------------------------
-## 直播API
+## Live BroadCast API
 ### `createLiveChannel`
 
 ```
-createLiveChannel(channelName, outputSourceType, sourceList)
+createLiveChannel(uuid, channelName, outputSourceType, sourceList)
 return channelId
 ```
+#### Input params
 parameter|type|describe
 ---------|----|--------
+uuid | String | user id
 channelName|String|channel name
 outputSourceType|String| Hls or Mpeg-dash
+
+#### Output params
+parameter|type|describe
+---------|----|--------
+code|Number|e.g. success: 200, fail: 401 501
+message|String| success or fail message
+channelId | String | live channel id
 
 ### `deleteLiveChannel`
 删除直播频道
 
+#### Input params
 parameter|type|describe
 ---------|----|--------
 channelIds|Array|channel Ids
 
-return|type|describe
+#### Output params
+parameter|type|describe
 -----|------|-------
-code| Number | 200 or other values
+code|Number|e.g. success: 200, fail: 401 501
+message|String| success or fail message
 
 ### `startLiveChannel`
 批量启用直播频道
 
+#### Input params
 parameter|type|describe
 ---------|----|--------
 channelIds|Array|channel Ids
+
+#### Output params
+parameter|type|describe
+-----|------|-------
+code|Number|e.g. success: 200, fail: 401 501
+message|String| success or fail message
 
 ### `stopLiveChannel`
 批量停止直播频道
