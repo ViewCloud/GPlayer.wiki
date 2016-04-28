@@ -10,6 +10,8 @@ register user's uuid to GuanCloud platform when getting online, where uuid is [u
 
 notify user's uuid to GuanCloud platform before getting offline, where uuid is [user_ip]_[random()]. 
 
+-------------------------------------------------
+## 直播API
 ### `createLiveChannel`
 
 ```
@@ -21,13 +23,8 @@ parameter|type|describe
 channelName|String|channel name
 outputSourceType|String| Hls or Mpeg-dash
 
-### `DescribeLiveChannelList`
-查询直播频道列表
-
-### `describelLiveChannel`
-查询直播频道详情
-### `modifyLiveChannel`
-修改直播频道
+### `deleteLiveChannel`
+删除直播频道
 
 ### `startLiveChannel`
 批量启用直播频道
@@ -35,11 +32,19 @@ outputSourceType|String| Hls or Mpeg-dash
 ### `stopLiveChannel`
 批量停止直播频道
 
+### `describelLiveChannel`
+查询直播频道详情
+
+### `modifyLiveChannel`
+修改直播频道
+
+### `describeLiveChannelList`
+查询直播频道列表
+
 ### `describeLiveOnlineUsers`
 查询直播频道当前并发收看数
 
-### `deleteLiveChannel`
-删除直播频道
+
 
 
 
