@@ -88,6 +88,7 @@ parameter|type|describe
 -----|------|-------
 code|Number|e.g. success: 200, fail: 401 501
 message|String| success or fail message
+channelInfo|Object|channel info
 
 ### `modifyLiveChannel`
 修改直播频道
@@ -116,7 +117,8 @@ parameter|type|describe
 -----|------|-------
 code|Number|e.g. success: 200, fail: 401 501
 message|String| success or fail message
-
+channelsCount|Number|all channels count
+channelList|Array|list of all channels
 
 ### `describeLiveOnlineUsers`
 查询直播频道当前并发收看数
@@ -131,5 +133,6 @@ parameter|type|describe
 -----|------|-------
 code|Number|e.g. success: 200, fail: 401 501
 message|String| success or fail message
+usersCount|Number| users count
 
 
