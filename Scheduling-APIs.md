@@ -12,7 +12,7 @@ notify user's uuid to GuanCloud platform before getting offline, where uuid is [
 
 -------------------------------------------------
 ## Live BroadCast API
-[`describeLiveOnlineUsers`](#describeLiveOnlineUsers)
+[`describeLiveOnlineUsers`](### describeLiveOnlineUsers)
 ### `createLiveChannel`
 
 ```
@@ -90,7 +90,7 @@ parameter|type|describe
 channelStatus|Number|channel status(e.g.,0, 1, 2)
 
 
-### `describeLiveOnlineUsers` ###
+### `describeLiveOnlineUsers`
 查询直播频道当前并发收看数
 
 parameter|type|describe
